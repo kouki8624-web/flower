@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fleur Bonheur - フラワーアレンジメント</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ナビゲーション -->
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="logo">Fleur Bonheur</a>
+      <button class="nav-toggle" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">私たちについて</a></li>
+        <li><a href="#gallery">ギャラリー</a></li>
+        <li><a href="#menu">メニュー</a></li>
+        <li><a href="#lessons">レッスン</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ヒーローセクション -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">Flower Arrangement Studio</p>
+      <h1>花と暮らす、<br>美しい毎日を。</h1>
+      <p class="hero-description">季節の花々で彩る、特別なひととき。<br>あなただけのフラワーアレンジメントをお届けします。</p>
+      <a href="#menu" class="btn btn-primary">商品を見る</a>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Aboutセクション -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <div class="about-image-placeholder">
+            <div class="flower-icon">&#x1F338;</div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-label">About Us</p>
+          <h2>自然の美しさを<br>暮らしの中に</h2>
+          <p>Fleur Bonheurは「花の幸福」という意味を込めた、フラワーアレンジメント専門のスタジオです。</p>
+          <p>一輪一輪の花が持つ個性を大切にし、季節の移ろいを感じられるアレンジメントをご提案いたします。ご自宅用からギフト、ウェディング装花まで、お客様のご要望に寄り添ったデザインをお届けします。</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">15</span>
+              <span class="stat-label">年の実績</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">3,000</span>
+              <span class="stat-label">以上のお届け</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">200</span>
+              <span class="stat-label">種以上の花材</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ギャラリーセクション -->
+  <section id="gallery" class="section gallery">
+    <div class="container">
+      <p class="section-label center">Gallery</p>
+      <h2 class="section-title">作品ギャラリー</h2>
+      <div class="gallery-filter">
+        <button class="filter-btn active" data-filter="all">すべて</button>
+        <button class="filter-btn" data-filter="bouquet">ブーケ</button>
+        <button class="filter-btn" data-filter="arrangement">アレンジメント</button>
+        <button class="filter-btn" data-filter="wedding">ウェディング</button>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="bouquet">
+          <div class="gallery-card" style="--hue: 340">
+            <div class="gallery-placeholder">&#x1F490;</div>
+            <div class="gallery-info">
+              <h3>Spring Bouquet</h3>
+              <p>春の花束</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="arrangement">
+          <div class="gallery-card" style="--hue: 280">
+            <div class="gallery-placeholder">&#x1F33A;</div>
+            <div class="gallery-info">
+              <h3>Table Arrangement</h3>
+              <p>テーブルアレンジ</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="wedding">
+          <div class="gallery-card" style="--hue: 30">
+            <div class="gallery-placeholder">&#x1F33B;</div>
+            <div class="gallery-info">
+              <h3>Wedding Flowers</h3>
+              <p>ウェディング装花</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="bouquet">
+          <div class="gallery-card" style="--hue: 120">
+            <div class="gallery-placeholder">&#x1F337;</div>
+            <div class="gallery-info">
+              <h3>Gift Bouquet</h3>
+              <p>ギフトブーケ</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="arrangement">
+          <div class="gallery-card" style="--hue: 200">
+            <div class="gallery-placeholder">&#x1F4AE;</div>
+            <div class="gallery-info">
+              <h3>Modern Style</h3>
+              <p>モダンアレンジ</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="wedding">
+          <div class="gallery-card" style="--hue: 350">
+            <div class="gallery-placeholder">&#x1F339;</div>
+            <div class="gallery-info">
+              <h3>Bridal Bouquet</h3>
+              <p>ブライダルブーケ</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- メニューセクション -->
+  <section id="menu" class="section menu">
+    <div class="container">
+      <p class="section-label center">Menu</p>
+      <h2 class="section-title">商品・サービス</h2>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-icon">&#x1F490;</div>
+          <h3>季節のブーケ</h3>
+          <p>旬の花を束ねた、季節感あふれるブーケ。お誕生日や記念日のプレゼントに。</p>
+          <div class="menu-price">
+            <span class="price">&#165;3,300</span><span class="price-note">〜</span>
+          </div>
+          <a href="#contact" class="btn btn-outline">注文する</a>
+        </div>
+        <div class="menu-card featured">
+          <div class="menu-badge">人気</div>
+          <div class="menu-icon">&#x1F33A;</div>
+          <h3>テーブルアレンジメント</h3>
+          <p>食卓やリビングを華やかに彩る、オリジナルアレンジメント。長持ちする花材を厳選。</p>
+          <div class="menu-price">
+            <span class="price">&#165;5,500</span><span class="price-note">〜</span>
+          </div>
+          <a href="#contact" class="btn btn-primary">注文する</a>
+        </div>
+        <div class="menu-card">
+          <div class="menu-icon">&#x1F339;</div>
+          <h3>ウェディング装花</h3>
+          <p>ブーケ、会場装花、ブートニアなど、特別な一日をトータルコーディネート。</p>
+          <div class="menu-price">
+            <span class="price">&#165;55,000</span><span class="price-note">〜</span>
+          </div>
+          <a href="#contact" class="btn btn-outline">相談する</a>
+        </div>
+        <div class="menu-card">
+          <div class="menu-icon">&#x1F33C;</div>
+          <h3>定期便サービス</h3>
+          <p>月2回、季節の花をご自宅にお届け。いつもの空間が特別な場所に変わります。</p>
+          <div class="menu-price">
+            <span class="price">&#165;4,400</span><span class="price-note">/月</span>
+          </div>
+          <a href="#contact" class="btn btn-outline">申し込む</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- レッスンセクション -->
+  <section id="lessons" class="section lessons">
+    <div class="container">
+      <div class="lessons-grid">
+        <div class="lessons-text">
+          <p class="section-label">Lessons</p>
+          <h2>フラワーアレンジメント<br>レッスン</h2>
+          <p>初心者から経験者まで、レベルに合わせた少人数制レッスン。花のある暮らしを始めてみませんか？</p>
+          <div class="lesson-list">
+            <div class="lesson-item">
+              <div class="lesson-tag">初心者</div>
+              <div>
+                <h4>体験レッスン</h4>
+                <p>90分 / &#165;3,850（花材費込み）</p>
+              </div>
+            </div>
+            <div class="lesson-item">
+              <div class="lesson-tag">月謝制</div>
+              <div>
+                <h4>レギュラーコース</h4>
+                <p>月2回 / &#165;8,800（花材費込み）</p>
+              </div>
+            </div>
+            <div class="lesson-item">
+              <div class="lesson-tag">資格取得</div>
+              <div>
+                <h4>ディプロマコース</h4>
+                <p>全24回 / &#165;264,000（花材費込み）</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">レッスンに申し込む</a>
+        </div>
+        <div class="lessons-image">
+          <div class="lessons-image-placeholder">
+            <div class="flower-icon">&#x1F3A8;</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- お客様の声 -->
+  <section class="section testimonials">
+    <div class="container">
+      <p class="section-label center">Testimonials</p>
+      <h2 class="section-title">お客様の声</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>「母の誕生日に贈ったブーケがとても喜ばれました。色合いのセンスが素晴らしいです。」</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">Y.T</div>
+            <div>
+              <strong>Y.T 様</strong>
+              <span>30代・会社員</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>「定期便を利用しています。毎回違うお花が届くのが楽しみで、部屋が明るくなりました。」</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">M.S</div>
+            <div>
+              <strong>M.S 様</strong>
+              <span>40代・主婦</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>「結婚式の装花をお願いしました。理想以上の仕上がりで、ゲストからも大好評でした。」</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A.K</div>
+            <div>
+              <strong>A.K 様</strong>
+              <span>20代・新婦</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- お問い合わせセクション -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="section-label">Contact</p>
+          <h2>お問い合わせ</h2>
+          <p>ご注文・ご相談はお気軽にどうぞ。<br>2営業日以内にご返信いたします。</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">&#x1F4CD;</span>
+              <div>
+                <strong>所在地</strong>
+                <p>〒150-0001<br>東京都渋谷区神宮前3-1-1</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">&#x1F4DE;</span>
+              <div>
+                <strong>電話番号</strong>
+                <p>03-1234-5678</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">&#x1F552;</span>
+              <div>
+                <strong>営業時間</strong>
+                <p>10:00 - 19:00（火曜定休）</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">お名前 <span class="required">*</span></label>
+              <input type="text" id="name" name="name" required placeholder="山田 太郎">
+            </div>
+            <div class="form-group">
+              <label for="email">メールアドレス <span class="required">*</span></label>
+              <input type="email" id="email" name="email" required placeholder="example@email.com">
+            </div>
+            <div class="form-group">
+              <label for="subject">お問い合わせ種別</label>
+              <select id="subject" name="subject">
+                <option value="">選択してください</option>
+                <option value="order">商品のご注文</option>
+                <option value="wedding">ウェディングのご相談</option>
+                <option value="lesson">レッスンのお申し込み</option>
+                <option value="subscription">定期便のお申し込み</option>
+                <option value="other">その他</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">メッセージ <span class="required">*</span></label>
+              <textarea id="message" name="message" rows="5" required placeholder="ご要望やご質問をお書きください"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">送信する</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">Fleur Bonheur</a>
+          <p>花と暮らす、美しい毎日を。</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="LINE">LINE</a>
+            <a href="#" aria-label="Facebook">Facebook</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>メニュー</h4>
+          <ul>
+            <li><a href="#about">私たちについて</a></li>
+            <li><a href="#gallery">ギャラリー</a></li>
+            <li><a href="#menu">商品・サービス</a></li>
+            <li><a href="#lessons">レッスン</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="#">特定商取引法に基づく表記</a></li>
+            <li><a href="#">プライバシーポリシー</a></li>
+            <li><a href="#">配送について</a></li>
+            <li><a href="#">よくあるご質問</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Fleur Bonheur. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
